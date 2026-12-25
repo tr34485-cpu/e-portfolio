@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>พอร์ตโฟลิโอ บดีศร กายิกา | วิศวกรรมเครื่องกล</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2a5b;--blue:#1d5fd1;--pale:#eaf1fc;--white:#fff;--text:#25344d}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:Prompt,sans-serif;color:var(--text);background:var(--white);line-height:1.7}
+a{color:var(--blue)}
+nav{position:sticky;top:0;background:var(--white);border-bottom:2px solid var(--pale);z-index:5}
+.wrap{max-width:980px;margin:auto;padding:0 20px}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:62px}
+nav b{color:var(--navy)}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul a{text-decoration:none;color:var(--navy)}
+#menu{display:none;background:none;border:2px solid var(--navy);color:var(--navy);border-radius:6px;padding:4px 12px;font:inherit}
+header{background:var(--navy) linear-gradient(#ffffff0f 1px,transparent 1px) 0 0/28px 28px;color:var(--white);padding:80px 0}
+header .wrap{display:flex;gap:30px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.3}
+.btn{display:inline-block;margin-top:24px;background:var(--white);color:var(--navy);padding:10px 24px;border-radius:6px;text-decoration:none;font-weight:600}
+.gear{width:200px;flex-shrink:0;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.gear{animation:none}html{scroll-behavior:auto}}
+section{padding:64px 0}
+section:nth-of-type(even){background:var(--pale)}
+h2{color:var(--navy);font-size:1.8rem;margin-bottom:24px}
+h3{color:var(--blue);font-size:1.15rem}
+p{max-width:65ch}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:20px}
+.tags li{border:1.5px solid var(--blue);border-radius:6px;padding:4px 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--white);border:1.5px solid #cbdaf3;border-top:6px solid var(--blue);border-radius:8px;padding:20px}
+.list div{border-left:4px solid var(--blue);padding-left:18px;margin-bottom:22px}
+footer{background:var(--navy);color:var(--white);padding:40px 0}
+footer a{color:var(--white)}
+@media(max-width:700px){
+#menu{display:block}
+nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:var(--white);flex-direction:column;padding:16px 20px;border-bottom:2px solid var(--pale)}
+nav ul.open{display:flex}
+header .wrap{flex-direction:column-reverse;align-items:flex-start}
+.gear{width:110px}
+}
+.profile{width:240px;height:240px;flex-shrink:0;object-fit:cover;object-position:top;border-radius:50%;border:6px solid #fff}
+@media(max-width:700px){.profile{width:160px;height:160px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>บดีศร กายิกา</b>
+  <button id="menu" aria-expanded="false">เมนู</button>
+  <ul id="links">
+    <li><a href="#home">หน้าแรก</a></li>
+    <li><a href="#about">แนะนำตัว</a></li>
+    <li><a href="#works">ผลงาน</a></li>
+    <li><a href="#activities">กิจกรรม</a></li>
+  </ul>
+</div></nav>
+
+<header id="home"><div class="wrap">
+  <div>
+    <h1>บดีศร กายิกา</h1>
+    <p>นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนธัญรัตน์<br>มุ่งสู่คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมเครื่องกล</p>
+    <a class="btn" href="#works">ดูผลงาน</a>
+  </div>
+  <img class="profile" src="images.jpg" alt="รูปโปรไฟล์">
+</div></header>
+
+<section id="about"><div class="wrap">
+  <h2>แนะนำตัว</h2>
+  <p>ผมสนใจเรื่องเครื่องยนต์กลไกจากการลองดูแลและซ่อมรถของตัวเอง เริ่มจากงานง่าย ๆ อย่างเปลี่ยนน้ำมันเครื่องและตรวจเบรก ทำให้อยากเข้าใจว่าชิ้นส่วนแต่ละอย่างทำงานอย่างไร และออกแบบให้ดีขึ้นได้อย่างไร จึงตั้งใจเรียนต่อด้านวิศวกรรมเครื่องกล</p>
+  <ul class="tags">
+    <li>ใช้เครื่องมือช่างพื้นฐาน</li><li>ตรวจหาสาเหตุของปัญหา</li><li>ฟิสิกส์และคณิตศาสตร์</li><li>ทำงานเป็นทีม</li>
+  </ul>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <h2>ผลงาน</h2>
+  <div class="grid">
+    <article class="card"><h3>ดูแลรถด้วยตัวเอง</h3><p>เปลี่ยนน้ำมันเครื่อง ทำความสะอาดกรองอากาศ และจดบันทึกรอบการบำรุงรักษา</p></article>
+    <article class="card"><img src="Mechanic_at_work_2.jpg" alt="ช่างกำลังซ่อมรถในอู่" style="display:block;width:100%;height:auto;border-radius:6px;margin-bottom:8px"><small style="display:block;margin-bottom:10px">ภาพประกอบโดย <a href="https://commons.wikimedia.org/wiki/File:Mechanic_at_work_2.jpg">Minette Lontsie</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small><h3>แก้ปัญหารถสตาร์ตไม่ติด</h3><p>ไล่ตรวจแบตเตอรี่ หัวเทียน และระบบเชื้อเพลิงทีละจุดเพื่อหาสาเหตุ</p></article>
+    <article class="card"><h3>เว็บไซต์พอร์ตโฟลิโอ</h3><p>สร้างด้วย HTML, CSS และ JavaScript โดยใช้ AI เป็นผู้ช่วย</p><a href="https://github.com/tr34485-cpu/e-portfolio" target="_blank" rel="noopener">เปิดดูบน GitHub</a></article>
+      </div>
+</div></section>
+
+<section id="activities"><div class="wrap list">
+  <h2>กิจกรรม</h2>
+  <div><h3>ช่วยงานซ่อมบำรุงในโรงเรียน</h3><p>ช่วยตรวจและซ่อมอุปกรณ์เล็ก ๆ น้อย ๆ ร่วมกับครูและเพื่อน</p></div>
+  <div><h3>กิจกรรมวันวิทยาศาสตร์</h3><p>ร่วมทำแบบจำลองกลไกเฟืองและอธิบายหลักการให้รุ่นน้อง</p></div>
+  <div><h3>ค่ายแนะแนววิศวกรรม</h3><p>เรียนรู้สาขาต่าง ๆ และลักษณะงานของวิศวกรเครื่องกล</p></div>
+</div></section>
+
+<footer><div class="wrap">
+  <h3 style="color:#fff">ติดต่อ</h3>
+  <p>อีเมล: <a href="mailto:example@email.com">example@email.com</a><br>GitHub: <a href="https://github.com/tr34485-cpu">github.com/tr34485-cpu</a></p>
+</div></footer>
+
+<script>
+const btn=document.getElementById('menu'),links=document.getElementById('links');
+btn.onclick=()=>btn.setAttribute('aria-expanded',links.classList.toggle('open'));
+links.onclick=()=>{links.classList.remove('open');btn.setAttribute('aria-expanded',false)};
+</script>
+</body>
+</html>
